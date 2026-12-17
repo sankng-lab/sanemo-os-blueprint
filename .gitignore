@@ -1,0 +1,40 @@
+# Environment and secrets
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+
+# Messaging sessions and runtime state
+auth_*/
+data/
+memory.json
+chatlog.json
+*session*.json
+
+# Database dumps
+*.sql
+*.bak
+*.dump
+
+# Documents (may hold financial or personal data)
+*.pdf
+*.xlsx
+*.csv
+
+# Dependencies, builds, logs
+node_modules/
+.next/
+dist/
+coverage/
+graphify-out/
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
